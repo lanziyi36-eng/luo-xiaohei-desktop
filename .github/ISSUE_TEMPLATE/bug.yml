@@ -4,12 +4,12 @@ title: "[问题] "
 body:
   - type: markdown
     attributes:
-      value: "感谢反馈。请先查看常见问题；这里的内容公开可见，请勿上传个人数据目录，并遮住截图中的隐私信息。"
+      value: "感谢反馈。请先查看常见问题；这里的内容公开可见，请勿上传 API Key 或个人数据目录，并遮住截图中的隐私信息。"
   - type: input
     id: version
     attributes:
       label: 小黑版本
-      placeholder: "例如：0.2.37"
+      placeholder: "例如：0.3.2 本地自配版"
     validations:
       required: true
   - type: input
@@ -27,6 +27,8 @@ body:
       options:
         - 安装、更新或启动
         - 桌宠、菜单或动画
+        - 聊天、API、项目或附件
+        - 常用网站
         - 随手记与待办
         - 课表、作息或图片识别
         - 提醒或演示模式
@@ -44,4 +46,4 @@ body:
     id: evidence
     attributes:
       label: 错误提示或截图（可选）
-      description: 请遮住姓名、课程、待办内容等个人信息
+      description: 请遮住 API Key、姓名、课程、聊天和待办内容等个人信息

@@ -2,9 +2,9 @@
 
 让小黑陪在桌面上。忙的时候安静陪伴，空下来记点想法，也帮你记住待办和下一节课。
 
-**[下载 Windows 安装包](https://github.com/lanziyi36-eng/luo-xiaohei-desktop/releases/latest/download/Xiaohei-Setup-0.2.37-win-x64.exe)** · [开始使用](docs/GETTING-STARTED.md) · [常见问题](docs/FAQ.md) · [反馈问题](https://github.com/lanziyi36-eng/luo-xiaohei-desktop/issues/new/choose)
+**[下载 Windows 安装包](https://github.com/lanziyi36-eng/luo-xiaohei-desktop/releases/download/v0.3.2/Xiaohei-Setup-0.3.2-win-x64.exe)** · [开始使用](docs/GETTING-STARTED.md) · [常见问题](docs/FAQ.md) · [反馈问题](https://github.com/lanziyi36-eng/luo-xiaohei-desktop/issues/new/choose)
 
-当前版本 **0.2.37** · **Windows 11 x64** · 本机保存 · 离线识别
+当前版本 **0.3.2 本地自配版** · **Windows 11 x64** · 本机保存 · 自填 DeepSeek API · 离线课表识别
 
 > **首次下载／安装：遇到提示时，需要手动确认信任文件。**
 >
@@ -22,21 +22,31 @@
 
 课表可以从图片导入，识别后核对再保存；上课时间、课间和特殊间隔都能自己设置。
 
+还可以找小黑聊天：按项目管理多段对话，上传或拖入附件，阅读公式、代码和表格，让助手安排课程、增加待办或完成电脑任务。小窗和全屏共用记录，项目和对话可以归档、恢复与删除。
+
+鼠标移到小黑身上，头顶会弹出常用网站、聊天、待办和今日课表四个气泡。常用网站初始为空，可以自行添加名称和网址；保存后自动关闭添加页，悬停条目时点击右侧“×”删除。
+
+下方为早期版本演示，当前菜单和聊天功能以[使用指南](docs/GETTING-STARTED.md)为准。
+
 https://github.com/user-attachments/assets/2fe00830-1169-4997-b257-9b9baec951e6
 
 ## 三步开始
 
 1. 下载上方安装包，双击运行。
 2. 选择是否创建桌面快捷方式、是否登录自动启动，点击安装。
-3. 从桌面“启动罗小黑”打开，**左键单击小黑进入菜单，按住左键拖动**。
+3. 从桌面“启动罗小黑本地版”打开，**左键单击小黑进入菜单，按住左键拖动**。首次打开聊天时，填写自己的 DeepSeek API Key 并保存。
 
 运行库、动画和 OCR 模型已经包含，无需编译或另行下载。其他问题见[安装与下载说明](docs/FAQ.md#安装与下载)。
+
+聊天默认使用 **DeepSeek Flash / max**，需要联网，用量由自己的 DeepSeek 账户计费。安装包不附带 API Key 或服务器配置，不聊天也能使用本机课程、事项和提醒。
 
 目前提供 Windows 11 x64 安装版。**macOS 暂不支持**；Windows 10 和 Windows ARM 设备尚未完成适配验证。
 
 ## 你的记录，留在你的电脑里
 
-无需注册账号。笔记、待办、课程和作息保存在本机，课表图片识别也在本机完成。升级与卸载会保留个人记录，换电脑前可以[完整备份](docs/FAQ.md#备份与更新)。
+无需注册小黑账号。课程、事项、对话、附件、常用网站和作息保存在本机，不接入同步服务器；课表图片识别也在本机完成。使用 AI 聊天时，相关对话上下文、附件和工具结果会发送给 DeepSeek，详见[数据说明](docs/PRIVACY.md)。升级与卸载会保留个人记录，换电脑前可以[完整备份](docs/FAQ.md#备份与更新)。
+
+本版使用独立的“罗小黑本地版”安装入口和数据目录，不自动卸载其他版本，也不自动合并它们的记录。首次安装的课程、事项、对话、附件和网站列表为空，默认每课 50 分钟、课间 10 分钟、课前提前 30 分钟提醒。
 
 提醒需要小黑运行；图片中的小字或复杂排版可能需要手工纠正。
 
